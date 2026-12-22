@@ -16,7 +16,7 @@ namespace HeroicLauncherSalsaNOW
     {
         static async Task Main(string[] args)
         {
-            string heroicDL = "https://salsanowfiles.work/zips/Heroic.zip";
+            string heroicDL = "https://storage.zortos.me/salsanow/zips/Heroic.zip";
             string salsaNowPath = "I:\\Apps\\SalsaNOW";
             string heroicPath = "I:\\Apps\\SalsaNOW\\HeroicLauncherGFN";
             string epicGamesPath = "I:\\Apps\\SalsaNOW\\EpicGamesPortable-1.0.0";
